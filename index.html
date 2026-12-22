@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BabyBoo Privacy Policy | Eternity31</title>
+  <meta name="description" content="How BabyBoo for Android handles local profiles, timer history, parent drawings, and software updates.">
+  <style>
+    :root { color-scheme: light; background: #f7f4fc; color: #231c32; }
+    body { margin: 0; font: 1rem/1.65 system-ui, sans-serif; }
+    main { max-width: 45rem; margin: 3rem auto; padding: clamp(1.25rem, 5vw, 3.5rem); background: #fff; border-radius: 1rem; }
+    h1, h2 { line-height: 1.2; }
+    h1 { margin: .25rem 0 .75rem; font-size: clamp(2rem, 6vw, 3rem); }
+    h2 { margin: 2rem 0 .5rem; font-size: 1.3rem; }
+    p, ul { margin: .65rem 0; }
+    li + li { margin-top: .45rem; }
+    a { color: #57328b; text-underline-offset: .15em; overflow-wrap: anywhere; }
+    .meta { color: #5c526b; }
+    code { overflow-wrap: anywhere; }
+    @media (max-width: 45rem) { main { margin: 0; border-radius: 0; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="meta">Eternity31</p>
+    <h1>BabyBoo Privacy Policy</h1>
+    <p class="meta">Last updated <time datetime="2026-12-22">22 December 2026</time></p>
+    <p>This policy applies to <strong>BabyBoo: Toddler Screen Time</strong> for Android, package <code>com.eternity31.screentime</code>, published by Eternity31. BabyBoo helps parents and caregivers run screen-time timers and manage what happens when a timer ends.</p>
+  </header>
+
+  <section>
+    <h2>Information handled in the app</h2>
+    <ul>
+      <li><strong>Child profiles.</strong> Parents can enter a name or nickname, select an age group and set a daily screen-time goal. The app uses those details to personalize the profile and compare BabyBoo timer history with the selected goal. You can use a nickname.</li>
+      <li><strong>Timers and preferences.</strong> BabyBoo saves selected durations, widget presets, the return interval, app preferences, and timer history such as when sessions started or ended and how long they ran. The in-app history summarizes BabyBoo timer sessions.</li>
+      <li><strong>Parent drawing.</strong> If you save a letter or symbol, BabyBoo processes the strokes on the device and keeps an encrypted drawing template for local verification. The template is protected by a key in Android Keystore.</li>
+    </ul>
+    <p>BabyBoo keeps child profiles, timer history, and parent drawings in its local app storage. These records are not included in the app's software update requests. The app has no BabyBoo account or cloud profile sync.</p>
+  </section>
+
+  <section>
+    <h2>Android permissions and controls</h2>
+    <ul>
+      <li><strong>Display over other apps.</strong> With your permission, BabyBoo can show its simulated battery and break screen when a timer ends while another app is visible. This feature does not record the screen or read content from other apps. The break can end at the configured return time or when a parent drawing matches. Android's own device authentication still applies.</li>
+      <li><strong>Timer notifications and background execution.</strong> BabyBoo uses a foreground service and Android's power-management features to run the countdown and handle the break deadline. Notification permission allows Android to display local timer notifications and controls.</li>
+      <li><strong>Permission walkthrough.</strong> The guide shows example settings screens and can use an installed offline English text-to-speech voice to read its instructions. The guide uses its own instructions and does not record your microphone or screen. Android handles the system settings you open from the guide.</li>
+    </ul>
+    <p>You can change overlay and notification access in Android Settings. Turning off overlay access limits BabyBoo's ability to show the break over another app. Background battery controls are managed by Android and may vary by phone.</p>
+  </section>
+
+  <section>
+    <h2>Software updates and diagnostics</h2>
+    <p>BabyBoo checks for compatible app updates using Expo Update when it launches with an internet connection. Requests are sent over HTTPS and can include a randomly generated installation identifier, IP address, platform and app runtime details, update channel, and update identifiers. After a failed launch, a later request may include recent failed update identifiers and a short launch error message.</p>
+    <p>Expo acts as a service provider. It uses these records to deliver updates, manage staged rollouts, count installations and failed installs, and troubleshoot or measure update delivery. The installation identifier is generated for the app installation and does not come from a Google account or hardware identifier. Expo says it removes launch error text from raw request logs after three days. Expo manages other update records under its own data handling terms. <a href="https://docs.expo.dev/eas-update/store-privacy-declarations/">Expo Update data handling</a> and <a href="https://expo.dev/privacy-explained">Expo privacy information</a>.</p>
+  </section>
+
+  <section>
+    <h2>Google Play, Android backup, and this website</h2>
+    <p>Google Play handles app downloads, tester enrollment, and any feedback you submit through Play. Android backup is enabled for this build. Depending on your phone, account settings and Android version, the system may copy or restore eligible app data through Android backup or device transfer. Backup and Play services operate under their respective providers' settings and policies. <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p>This page has no forms or advertising scripts. The website host may process standard connection information to serve and secure the page. BabyBoo's launch-list and referral site has its own privacy notice.</p>
+  </section>
+
+  <section>
+    <h2>Advertising, sharing, and children’s privacy</h2>
+    <p>This Android release does not display ads or use child profiles, timer history, or parent drawings for advertising. Eternity31 does not sell these records. Technical information is processed by the update service as described above.</p>
+    <p>BabyBoo's setup is intended for parents and caregivers. An adult can enter profile information to configure timers for a child. Children do not need to create an account or provide an email address to use a timer. If you have a concern about information entered for a child, please contact us.</p>
+  </section>
+
+  <section>
+    <h2>Retention, deletion, and support</h2>
+    <p>Local profiles, settings, saved drawings, and timer history are kept in app storage so they remain available between sessions. To erase the local app copy, go to <strong>Android Settings → Apps → BabyBoo → Storage → Clear storage</strong>. This resets the app and removes saved settings, profiles, drawings, and history from that installation. Uninstalling removes the local app copy. Manage any retained system backups separately through your phone or backup provider.</p>
+    <p>If you email support, we receive your email address and what you choose to include. We use the correspondence to answer you and retain it as needed to handle the request and meet applicable obligations. You can contact us with questions or request deletion of information we hold about your request. Clearing app storage does not delete records already processed by an update provider or a previous support email.</p>
+  </section>
+
+  <section>
+    <h2>Contact and changes to this policy</h2>
+    <p>For privacy questions, contact <strong>Eternity31</strong> at <a href="mailto:support@babyboo.app">support@babyboo.app</a>. Please avoid sending a child’s full name or a parent drawing in a support message.</p>
+    <p>If the app’s data practices change, we will update this page and the date above.</p>
+  </section>
+</main>
+</body>
+</html>
